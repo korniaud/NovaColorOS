@@ -1,0 +1,74 @@
+# NovaColorOS — exclusions Git (OPT-001, 14/12/2026)
+# Principe : le dépôt contient uniquement documentation, scripts et références d'audit non sensibles.
+# Doc : https://git-scm.com/docs/gitignore — contrôle : git check-ignore -v <chemin> ; git status --ignored
+
+# --- Firmware, images et contenus propriétaires BOOX/Qualcomm ---
+/firmware/
+/images/
+/extracted/
+/analysis/
+*.upx
+*.img
+*.br
+*.dat
+*.elf
+*.mbn
+*.wbf
+*.so
+*.jar
+*.odex
+*.vdex
+*.oat
+*.bin
+/system-inventory.txt
+/vendor-inventory.txt
+
+# --- Archives (dont system-config.zip, vendor-config.zip, futurs rapports bruts) ---
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.xz
+*.zst
+
+# --- APK et paquets Android ---
+*.apk
+*.apks
+*.xapk
+*.aab
+*.apkm
+
+# --- Dépôts tiers et dépendances ---
+/sdat2img/
+/decryptBooxUpdateUpx/
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# --- Données personnelles, sauvegardes, dumps, sorties runtime ---
+/backups/
+/sauvegardes/
+/dumps/
+/audit/raw/
+/audit/private/
+/audit/logs/
+/audit/verifications/
+*.ab
+*.sdr/
+*.log
+*.tmp
+
+# --- Secrets ---
+.env
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+verity_key
+
+# --- Réglages locaux des clients IA ---
+.claude/settings.local.json

@@ -1,0 +1,850 @@
+{
+  "schema": "novacoloros-opt001/1",
+  "createdUtc": "2026-12-14T19:52:21.4124564Z",
+  "target": {
+    "model": "Nova3Color",
+    "build": 12699,
+    "displayId": "2023-12-12_22-11_3.5_4687b1901",
+    "fingerprint": "ONYX/Nova3Color/Nova3Color:10/2023-12-12_22-11_3.5_4687b1901/12699:user/dev-keys",
+    "sourceUrl": [
+      "http://firmware-us.boox.com/7b767b147c4939fc5b32cb7571ea0a92/update.upx"
+    ],
+    "note": "Telechargement HTTP : integrite controlee, authenticite non etablie par le MD5."
+  },
+  "upxMd5": {
+    "expected": "7b767b147c4939fc5b32cb7571ea0a92",
+    "actual": "7b767b147c4939fc5b32cb7571ea0a92",
+    "match": true,
+    "expectedSize": 1705824454,
+    "actualSize": 1705824454,
+    "sizeMatch": true
+  },
+  "zipTest": {
+    "exitCode": 0,
+    "ok": true
+  },
+  "zipCrc": {
+    "allMatch": true,
+    "entries": [
+      {
+        "path": "META-INF\\com\\android\\metadata",
+        "zipCrc": "EAD7E024",
+        "localCrc": "EAD7E024",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "compatibility.zip",
+        "zipCrc": "0AB17F4D",
+        "localCrc": "0AB17F4D",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "system.new.dat.br",
+        "zipCrc": "30FE3FB6",
+        "localCrc": "30FE3FB6",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "system.patch.dat",
+        "zipCrc": "00000000",
+        "localCrc": "00000000",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "vendor.new.dat.br",
+        "zipCrc": "94D34B27",
+        "localCrc": "94D34B27",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "vendor.patch.dat",
+        "zipCrc": "00000000",
+        "localCrc": "00000000",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "META-INF\\com\\google\\android\\update-binary",
+        "zipCrc": "8F5505E7",
+        "localCrc": "8F5505E7",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "META-INF\\com\\google\\android\\updater-script",
+        "zipCrc": "921E9B60",
+        "localCrc": "921E9B60",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "abl.elf",
+        "zipCrc": "482C9478",
+        "localCrc": "482C9478",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "boot.img",
+        "zipCrc": "3792667D",
+        "localCrc": "3792667D",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "persist.img",
+        "zipCrc": "037DA998",
+        "localCrc": "037DA998",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "pmic.elf",
+        "zipCrc": "67F79454",
+        "localCrc": "67F79454",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "rpm.mbn",
+        "zipCrc": "472F9B6B",
+        "localCrc": "472F9B6B",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "system.transfer.list",
+        "zipCrc": "A51BD7EB",
+        "localCrc": "A51BD7EB",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "vendor.transfer.list",
+        "zipCrc": "7578E423",
+        "localCrc": "7578E423",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "xbl.elf",
+        "zipCrc": "259959E5",
+        "localCrc": "259959E5",
+        "match": true,
+        "note": ""
+      },
+      {
+        "path": "META-INF\\com\\android\\otacert",
+        "zipCrc": "CF1852C3",
+        "localCrc": "CF1852C3",
+        "match": true,
+        "note": ""
+      }
+    ]
+  },
+  "verity": {
+    "tool": "verity_fec_check.py",
+    "images": [
+      {
+        "image": "images/vendor.img",
+        "size": 838860800,
+        "errors": [],
+        "ext4": {
+          "magic_ok": true,
+          "block_size": 4096,
+          "blocks_count_lo": 201594,
+          "fs_size_bytes": 825729024
+        },
+        "fec_header_primary": {
+          "magic": "0xFECFECFE",
+          "magic_ok": true,
+          "version": 0,
+          "header_size": 60,
+          "roots": 2,
+          "fec_size": 6586368,
+          "inp_size": 832270336,
+          "hash": "ebe729395ff43c19ce315a3bb0c5b3696166b45537ba9affa376b3915830e28c"
+        },
+        "fec_header_backup": {
+          "magic": "0xFECFECFE",
+          "magic_ok": true,
+          "version": 0,
+          "header_size": 60,
+          "roots": 2,
+          "fec_size": 6586368,
+          "inp_size": 832270336,
+          "hash": "ebe729395ff43c19ce315a3bb0c5b3696166b45537ba9affa376b3915830e28c"
+        },
+        "fec_header_used": "principal",
+        "fec_layout": {
+          "inp_plus_fec_plus_block_equals_size": true,
+          "expected_fec_size_from_roots": 6586368,
+          "fec_size_consistent": true
+        },
+        "fec_data_sha256": "ebe729395ff43c19ce315a3bb0c5b3696166b45537ba9affa376b3915830e28c",
+        "fec_data_hash_matches_header": true,
+        "verity_metadata_offset": 832237568,
+        "verity_magic": "0xB001B001",
+        "verity_enabled_magic": true,
+        "verity_disabled_magic": false,
+        "verity_metadata_version": 0,
+        "verity_signature_sha256": "53ac70e1f77dde6053627924b5bff673023bafee3f65c22d2b20758f32b56bda",
+        "verity_signature_nonzero": true,
+        "verity_table": "1 /dev/block/bootdevice/by-name/vendor /dev/block/bootdevice/by-name/vendor 4096 4096 201594 201594 sha256 2eb13b0e2a4be6a8dd6d8ea2b3a320f4535e801a6d0f93c057da3990ebcdac8a aee087a5be3b982978c923f566a94613496b417f2af592639bc80d141e34dfe7",
+        "verity_table_fields": {
+          "version": "1",
+          "data_dev": "/dev/block/bootdevice/by-name/vendor",
+          "hash_dev": "/dev/block/bootdevice/by-name/vendor",
+          "data_block_size": 4096,
+          "hash_block_size": 4096,
+          "num_data_blocks": 201594,
+          "hash_start_block": 201594,
+          "algorithm": "sha256",
+          "root_hash": "2eb13b0e2a4be6a8dd6d8ea2b3a320f4535e801a6d0f93c057da3990ebcdac8a",
+          "salt": "aee087a5be3b982978c923f566a94613496b417f2af592639bc80d141e34dfe7",
+          "optional_args": []
+        },
+        "verity_signature_check": {
+          "key_sha256": "5b5790b5632958cc53ad4358eec77a40f9d4ee09e338280726113d3e13759d3d",
+          "key_bits": 2048,
+          "key_exponent": 65537,
+          "valid": true,
+          "detail": {
+            "table_brute": true,
+            "table_sans_nul": true
+          }
+        },
+        "data_blocks_match_ext4": true,
+        "computed_root_hash": "2eb13b0e2a4be6a8dd6d8ea2b3a320f4535e801a6d0f93c057da3990ebcdac8a",
+        "root_hash_matches_table": true,
+        "hash_tree": {
+          "offset": 825729024,
+          "size": 6508544,
+          "levels_blocks": [
+            1575,
+            13,
+            1
+          ],
+          "layout_ext4_tree_metadata_equals_inp": true,
+          "stored_matches_computed": true
+        }
+      },
+      {
+        "image": "images/system.img",
+        "size": 3221225472,
+        "errors": [],
+        "ext4": {
+          "magic_ok": true,
+          "block_size": 4096,
+          "blocks_count_lo": 774155,
+          "fs_size_bytes": 3170938880
+        },
+        "fec_header_primary": {
+          "magic": "0xFECFECFE",
+          "magic_ok": true,
+          "version": 0,
+          "header_size": 60,
+          "roots": 2,
+          "fec_size": 25272320,
+          "inp_size": 3195949056,
+          "hash": "e1a398d5c940d9218bc732d98e24076b4ffa07f5ec0ba904716bf4a5c3b7fc74"
+        },
+        "fec_header_backup": {
+          "magic": "0xFECFECFE",
+          "magic_ok": true,
+          "version": 0,
+          "header_size": 60,
+          "roots": 2,
+          "fec_size": 25272320,
+          "inp_size": 3195949056,
+          "hash": "e1a398d5c940d9218bc732d98e24076b4ffa07f5ec0ba904716bf4a5c3b7fc74"
+        },
+        "fec_header_used": "principal",
+        "fec_layout": {
+          "inp_plus_fec_plus_block_equals_size": true,
+          "expected_fec_size_from_roots": 25272320,
+          "fec_size_consistent": true
+        },
+        "fec_data_sha256": "e1a398d5c940d9218bc732d98e24076b4ffa07f5ec0ba904716bf4a5c3b7fc74",
+        "fec_data_hash_matches_header": true,
+        "verity_metadata_offset": 3195916288,
+        "verity_magic": "0xB001B001",
+        "verity_enabled_magic": true,
+        "verity_disabled_magic": false,
+        "verity_metadata_version": 0,
+        "verity_signature_sha256": "88625dae29128c170d88da4509c77961a4f1b947c05d6b866aadcadebfc2a3e8",
+        "verity_signature_nonzero": true,
+        "verity_table": "1 /dev/block/bootdevice/by-name/system /dev/block/bootdevice/by-name/system 4096 4096 774155 774155 sha256 b8548c94125ec6d4a082597f1e9dd73ff41f65ac0e995d4ff47b6a3370e83c4f aee087a5be3b982978c923f566a94613496b417f2af592639bc80d141e34dfe7",
+        "verity_table_fields": {
+          "version": "1",
+          "data_dev": "/dev/block/bootdevice/by-name/system",
+          "hash_dev": "/dev/block/bootdevice/by-name/system",
+          "data_block_size": 4096,
+          "hash_block_size": 4096,
+          "num_data_blocks": 774155,
+          "hash_start_block": 774155,
+          "algorithm": "sha256",
+          "root_hash": "b8548c94125ec6d4a082597f1e9dd73ff41f65ac0e995d4ff47b6a3370e83c4f",
+          "salt": "aee087a5be3b982978c923f566a94613496b417f2af592639bc80d141e34dfe7",
+          "optional_args": []
+        },
+        "verity_signature_check": {
+          "key_sha256": "5b5790b5632958cc53ad4358eec77a40f9d4ee09e338280726113d3e13759d3d",
+          "key_bits": 2048,
+          "key_exponent": 65537,
+          "valid": true,
+          "detail": {
+            "table_brute": true,
+            "table_sans_nul": true
+          }
+        },
+        "data_blocks_match_ext4": true,
+        "computed_root_hash": "b8548c94125ec6d4a082597f1e9dd73ff41f65ac0e995d4ff47b6a3370e83c4f",
+        "root_hash_matches_table": true,
+        "hash_tree": {
+          "offset": 3170938880,
+          "size": 24977408,
+          "levels_blocks": [
+            6049,
+            48,
+            1
+          ],
+          "layout_ext4_tree_metadata_equals_inp": true,
+          "stored_matches_computed": true
+        }
+      }
+    ],
+    "boot": {
+      "image": "C:/NovaColorOS/extracted/boot.img",
+      "size": 13276456,
+      "magic": "ANDROID!",
+      "header_version": 0,
+      "avb_footer_present": false,
+      "avb0_present_in_first_4k": false
+    },
+    "verity_key": {
+      "path_size": 524,
+      "words": 64,
+      "bits": 2048,
+      "exponent": 65537,
+      "sha256": "5b5790b5632958cc53ad4358eec77a40f9d4ee09e338280726113d3e13759d3d"
+    }
+  },
+  "verityExit": 0,
+  "tools": {
+    "powershell": "7.7.1",
+    "os": "Microsoft Windows NT 10.0.26300.0",
+    "git": "git version 2.56.0.windows.4",
+    "sevenZip": "7-Zip 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06",
+    "python": "Python 3.15.2",
+    "repositories": [
+      {
+        "path": "sdat2img",
+        "remote": "https://github.com/xpirt/sdat2img.git",
+        "commit": "0eec6c264645ad610169b3c807175c437e1f3aa4",
+        "commitDate": "2025-12-26T19:47:22+02:00",
+        "subject": "Create FUNDING.yml",
+        "dirty": false,
+        "submodules": []
+      },
+      {
+        "path": "decryptBooxUpdateUpx",
+        "remote": "https://github.com/Hagb/decryptBooxUpdateUpx.git",
+        "commit": "8f092ad8908146360dec0a4385c29b98174acf5d",
+        "commitDate": "2026-12-09T10:03:59+01:00",
+        "subject": "Add Go6_2 (Go 6 Gen II, international) from xyc0677",
+        "dirty": false,
+        "submodules": [
+          "-0915507b92699685af5dc266114f01451aed0fd2 ExAndroidNativeEmu"
+        ]
+      }
+    ],
+    "scripts": {
+      "scripts/reference-firmware.ps1": "9c5da6cdf624575676f230d7981a5ac08d4fa3b1478a47b1b49ef0b03fb2a0a0",
+      "scripts/verity_fec_check.py": "32425ca80dd57916af105ba9ca0651184ac5a94b4c113f17d9ed6ed568e72a85"
+    }
+  },
+  "files": [
+    {
+      "path": "analysis/system/bin/init.onyx-misc.sh",
+      "category": "derive",
+      "size": 2748,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "32f5f902d68edf409bb1ed43d360aac327c10ad269824a17a5ca436f0a881be7"
+    },
+    {
+      "path": "analysis/system/bin/init.onyx.sh",
+      "category": "derive",
+      "size": 1936,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "425eafca345ddf386bd890bcbfa426a1a036ace009d172f4d3d2669bd9d28418"
+    },
+    {
+      "path": "analysis/system/build.prop",
+      "category": "derive",
+      "size": 7165,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "14c92b58164141fe79e56d94cf18b90721bead7dd4611bda8c784abcea40ae88"
+    },
+    {
+      "path": "analysis/system/etc/permissions/privapp-permissions-onyx.xml",
+      "category": "derive",
+      "size": 2597,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "0f8098a12722a8342980399011485c65eecde9ccb0051339861ae83bb2757027"
+    },
+    {
+      "path": "analysis/system/etc/sysconfig/onyx_whitelist.xml",
+      "category": "derive",
+      "size": 2137,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "d12d614eed9e6da93b12491f2e8be52e8a6d18e10d7c457648b6a3530588577b"
+    },
+    {
+      "path": "analysis/system/framework/framework.jar",
+      "category": "derive",
+      "size": 28094738,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "31d50cf17a3bc090a4d8c21bc6fc63d2e3994554c07a098658c442334b346521"
+    },
+    {
+      "path": "analysis/system/framework/services.jar",
+      "category": "derive",
+      "size": 12393012,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "b0089996f955a57a2d1afb02070a6f536f720a30a7d73ebf4dd7a9052c1ae809"
+    },
+    {
+      "path": "analysis/system/lib64/libonyx_algorithm.so",
+      "category": "derive",
+      "size": 5752,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "dbab199c387fb33fc2d814395f8328e86e801fb3d199645b54ffdd717d701979"
+    },
+    {
+      "path": "analysis/system/lib64/libonyx_babylon.so",
+      "category": "derive",
+      "size": 1210560,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "c7aa28c6fed0daca6c7cfbf6d43e4ed1c8b98da471f92ccaf00ae0500c4be62d"
+    },
+    {
+      "path": "analysis/system/lib64/libonyx_cfa.so",
+      "category": "derive",
+      "size": 14176,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "0294b856120431d4477c0ea2e5b199b5e3a988a03c7be47e5e9050b985fec51c"
+    },
+    {
+      "path": "analysis/system/lib64/libonyx_dsl.so",
+      "category": "derive",
+      "size": 14176,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "fbbe67a1ec06a9f5c16387a49db23afd3ae0032cba14d2fc08c24bad76bb4925"
+    },
+    {
+      "path": "analysis/system/lib64/libonyx_epd_listener.so",
+      "category": "derive",
+      "size": 41240,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "300ad504a5fe409f1de0af8faf8d9244942446790838fc052a8bfda644910300"
+    },
+    {
+      "path": "analysis/system/lib64/libonyx_mdict.so",
+      "category": "derive",
+      "size": 1280192,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "81ea02df070241dedcc27f2f781b9da6d335e32cf3861394d01b669627d22270"
+    },
+    {
+      "path": "analysis/system/lib64/libonyx_memory_test.so",
+      "category": "derive",
+      "size": 5832,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "a320b621386e07b5498e4dc9aeeeb2c4a9467717d71c09403aaeb47ba4a191d8"
+    },
+    {
+      "path": "analysis/system/lib64/libonyx_neo_dither.so",
+      "category": "derive",
+      "size": 15552,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "c8b2b3676c85d3196a879f97df5da2125bd2fe9d087681a280cdfe7a3a36e939"
+    },
+    {
+      "path": "analysis/system/lib64/libonyx_pen_touch_reader.so",
+      "category": "derive",
+      "size": 59312,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "beed0fcab247b5dd0aa896c30d2824b0478226acfe0571d3ee5951c7189c76c9"
+    },
+    {
+      "path": "analysis/system/lib64/libonyx_stardict.so",
+      "category": "derive",
+      "size": 1116136,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "865c9e77e6b7c735444c6c5ee4e3c0c721b027e94ce386f98705ed75115ee89e"
+    },
+    {
+      "path": "analysis/vendor/bin/init.qcom.early_boot.sh",
+      "category": "derive",
+      "size": 15454,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "34100ea116cbb8b9d1216a3e9edf38108f5f063e3d414a9ae219630d340d7b9a"
+    },
+    {
+      "path": "analysis/vendor/bin/init.qcom.post_boot.sh",
+      "category": "derive",
+      "size": 253162,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "9234e5db3fef4b7f0159c349b627e8a6917e2063e717394b2572edefa9bc3fd3"
+    },
+    {
+      "path": "analysis/vendor/build.prop",
+      "category": "derive",
+      "size": 6393,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "a6d4eb2f11ae619d78b09d3a079536ae2f9ebe7bdb6c21513e404d9b2d57c8bf"
+    },
+    {
+      "path": "analysis/vendor/default.prop",
+      "category": "derive",
+      "size": 485,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "89d3137bfead1b4215ea9074ea9267adb876d88ac18fb3837768c1b71e4ac8cf"
+    },
+    {
+      "path": "analysis/vendor/etc/fstab.qcom",
+      "category": "derive",
+      "size": 2109,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "8b1aa4ca70e03ab45bcb686593c31610396d8e39284d54a33e77caf766a1b9b3"
+    },
+    {
+      "path": "analysis/vendor/etc/init/hw/init.onyx.rc",
+      "category": "derive",
+      "size": 723,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "8e2efeaee747244b628d564be9a892c184c7531bf2105c9f2219f41a8305c57c"
+    },
+    {
+      "path": "analysis/vendor/etc/init/hw/init.qcom.rc",
+      "category": "derive",
+      "size": 36276,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "c7cdd1a67c6f295dba9ddc871d3ae03ea67fef9c8d6813f9c1e9afddde1302c6"
+    },
+    {
+      "path": "analysis/vendor/etc/init/hw/init.target.rc",
+      "category": "derive",
+      "size": 13519,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "7a69c1f7f1dcc43bb776b6dc5cce2ad051da2af264920132446ccbe72f90aa36"
+    },
+    {
+      "path": "analysis/vendor/etc/msm_irqbalance_sdm630.conf",
+      "category": "derive",
+      "size": 150,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "7c12074351cb006d74474ec25234afdf7930b532f39994c64e14c0172ca52120"
+    },
+    {
+      "path": "analysis/vendor/etc/msm_irqbalance.conf",
+      "category": "derive",
+      "size": 150,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "45a313e96dbff7952ca8d69a8dd9095f01501a4bfb41ef8ea17c35bf06daa940"
+    },
+    {
+      "path": "analysis/vendor/etc/perf/commonresourceconfigs.xml",
+      "category": "derive",
+      "size": 16020,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "cf100a742037f56f9be530f9f7e161bb06946cd236e4bae7c19ec29bdf5bc8d0"
+    },
+    {
+      "path": "analysis/vendor/etc/perf/perfboostsconfig.xml",
+      "category": "derive",
+      "size": 17365,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "97f3ef002b4fabb23adfaf22b789a43796ea48d75879209c95c696e3024b661f"
+    },
+    {
+      "path": "analysis/vendor/etc/perf/perfconfigstore.xml",
+      "category": "derive",
+      "size": 1463,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "bf32716501e34f875b9298a3b78e618d1109dcac4d6e5b4512f08e72990d0f67"
+    },
+    {
+      "path": "analysis/vendor/etc/perf/targetconfig.xml",
+      "category": "derive",
+      "size": 3337,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "32830282d7b1918b077343f14124f3f2ba3a2a4c1c85618e96ac0c218e899884"
+    },
+    {
+      "path": "analysis/vendor/etc/perf/targetresourceconfigs.xml",
+      "category": "derive",
+      "size": 3092,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "5cdb2daa260b5547bd58f53e5a6bb9a3c24f50cf116ebcabbb03ee5870831f55"
+    },
+    {
+      "path": "analysis/vendor/etc/thermal-engine.conf",
+      "category": "derive",
+      "size": 84,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "c32b39af7a19759a7db7f8b2d92d069a0534848aa7a195ca2cec24aa6c317cb3"
+    },
+    {
+      "path": "analysis/waveform/eink_waveform.wbf",
+      "category": "derive",
+      "size": 426084,
+      "lastWriteUtc": "2009-01-01T00:00:00.0000000Z",
+      "sha256": "1622c038daf373e4be9c1cc71e01f52480fa69804bf0f81d92bc5a0e17090526"
+    },
+    {
+      "path": "decompress.py",
+      "category": "outil",
+      "size": 1031,
+      "lastWriteUtc": "2026-12-14T19:13:15.7893485Z",
+      "sha256": "971dbd53f19e142a66e2b73c86754e6e75fddeb57fb34c89288fb6002ba72f72"
+    },
+    {
+      "path": "decryptBooxUpdateUpx/BooxKeyConvert.py",
+      "category": "outil",
+      "size": 1984,
+      "lastWriteUtc": "2026-12-14T19:08:59.1572258Z",
+      "sha256": "fdef22d654d2eadffb91b24575a45b9003725895be788f6a6845218acc1e99dc"
+    },
+    {
+      "path": "decryptBooxUpdateUpx/BooxKeys.csv",
+      "category": "outil",
+      "size": 9593,
+      "lastWriteUtc": "2026-12-14T19:08:59.1572258Z",
+      "sha256": "741cd2dc55c41b526dd8d9aed0647d4e2dd8896d39797224d7b196428b9c5704"
+    },
+    {
+      "path": "decryptBooxUpdateUpx/DeBooxUpx.py",
+      "category": "outil",
+      "size": 3032,
+      "lastWriteUtc": "2026-12-14T19:08:59.1572258Z",
+      "sha256": "8c40597f816d57f1f4193bc723e986c92b4ccbb2d3f13dc87686bd21788ebb67"
+    },
+    {
+      "path": "decryptBooxUpdateUpx/ota_jni.py",
+      "category": "outil",
+      "size": 1869,
+      "lastWriteUtc": "2026-12-14T19:08:59.1728667Z",
+      "sha256": "bff34717b8a9242f34aba61b972b51a359dd5d753c33734e2add36ea1b20bd85"
+    },
+    {
+      "path": "extracted/abl.elf",
+      "category": "origine",
+      "size": 151552,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "ebb022e1137fddd45861496f8d3d297e1cd2285a8f2427e827758c25cecdc00c"
+    },
+    {
+      "path": "extracted/boot.img",
+      "category": "origine",
+      "size": 13276456,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "6d7da1d0daa61a37662bb3df472ca9cf717af461dba6e81f0a308b339832728d"
+    },
+    {
+      "path": "extracted/compatibility.zip",
+      "category": "origine",
+      "size": 6976,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "bb84a8b6975b068edcb60bd3da48cf89cac253d629fc655b8f36d8af4795c024"
+    },
+    {
+      "path": "extracted/META-INF/com/android/metadata",
+      "category": "origine",
+      "size": 304,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "77f15b348e5bd83d4635a3c6c1a794d394819d904239a84feaf5e28a62ab9233"
+    },
+    {
+      "path": "extracted/META-INF/com/android/otacert",
+      "category": "origine",
+      "size": 1484,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "2274ba936e07d4499fafefdadedc2215fa63fcf45844aa9533e89ac5ecc72c68"
+    },
+    {
+      "path": "extracted/META-INF/com/google/android/update-binary",
+      "category": "origine",
+      "size": 2134304,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "267c6cf0604de02fe94d654bebe1e909f98f32257f3d46dcda7c3d925a3eeaa0"
+    },
+    {
+      "path": "extracted/META-INF/com/google/android/updater-script",
+      "category": "origine",
+      "size": 1523,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "6f5de6c5b5e6b8229e03003f53083251927394a9b68f00d854ef1efbf668c998"
+    },
+    {
+      "path": "extracted/persist.img",
+      "category": "origine",
+      "size": 33554432,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "6f2c41f20b6cfc3dc3515e7eccf8406706850f1c22f8af54200ddae9d3e016f4"
+    },
+    {
+      "path": "extracted/pmic.elf",
+      "category": "origine",
+      "size": 39896,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "e7c0e87e0a060ac97af2b9b84c872fd6a19605ce58334c64b2a918b988fed381"
+    },
+    {
+      "path": "extracted/rpm.mbn",
+      "category": "origine",
+      "size": 224840,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "4b765b7d62b9e27cc58dfe41f015456c43669f024946d97f554c498d38892f08"
+    },
+    {
+      "path": "extracted/system.new.dat",
+      "category": "origine",
+      "size": 2843963392,
+      "lastWriteUtc": "2026-12-14T19:13:34.9364939Z",
+      "sha256": "33db4f49b3293769fad1f1c00ee7880442a7f71a18a7fcd684d44052230d8b32"
+    },
+    {
+      "path": "extracted/system.new.dat.br",
+      "category": "origine",
+      "size": 1527715095,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "43cc34b0fde900296050ca62860941abc32068faafd70f58476b7c94c7ddf208"
+    },
+    {
+      "path": "extracted/system.patch.dat",
+      "category": "origine",
+      "size": 0,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "extracted/system.transfer.list",
+      "category": "origine",
+      "size": 14500,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "4c2c8e7ab061a1ab0d0491286b75a03b334f7c08d915fc08c7e5cdf062a1d915"
+    },
+    {
+      "path": "extracted/vendor.new.dat",
+      "category": "origine",
+      "size": 550273024,
+      "lastWriteUtc": "2026-12-14T19:13:37.4264636Z",
+      "sha256": "8686bec99ae1230f3ad627c7035c3afd4b530873762af69fdedd522344f9dd75"
+    },
+    {
+      "path": "extracted/vendor.new.dat.br",
+      "category": "origine",
+      "size": 162377781,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "f252e22a3f379fcdb96f5a339b0fb14796cd694d8969797d07d48b15ab0b7855"
+    },
+    {
+      "path": "extracted/vendor.patch.dat",
+      "category": "origine",
+      "size": 0,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "extracted/vendor.transfer.list",
+      "category": "origine",
+      "size": 2888,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "7041af8fa25deb544d08b58d3c131218714ce82543637c89c9021cfea2bba048"
+    },
+    {
+      "path": "extracted/xbl.elf",
+      "category": "origine",
+      "size": 2564025,
+      "lastWriteUtc": "2008-12-31T23:00:00.0000000Z",
+      "sha256": "5a7ca11e5bf5b40c3376272f6b3dfc6001f5076812577f0aa36dd1c0f52c9dfb"
+    },
+    {
+      "path": "firmware/firmware-info.json",
+      "category": "origine",
+      "size": 9908,
+      "lastWriteUtc": "2026-12-14T19:05:28.7724628Z",
+      "sha256": "f82c886a8d3fbdd7e9abecd877e19ef138fdc4e035106f96a50a357aeb76afe8"
+    },
+    {
+      "path": "firmware/update.upx",
+      "category": "origine",
+      "size": 1705824454,
+      "lastWriteUtc": "2026-12-14T19:08:20.1001604Z",
+      "sha256": "dcbe6305160a205c474ce3373a1343a51813ce8aad2ca7ace5663cad39fd3081"
+    },
+    {
+      "path": "firmware/update.zip",
+      "category": "origine",
+      "size": 1705824454,
+      "lastWriteUtc": "2026-12-14T19:09:43.2224119Z",
+      "sha256": "7d2c18015e4f8729296a8aed45a3a7ae626c6d6adc8e103660a864f6e240d97b"
+    },
+    {
+      "path": "images/system.img",
+      "category": "origine",
+      "size": 3221225472,
+      "lastWriteUtc": "2026-12-14T19:14:04.7824773Z",
+      "sha256": "8f8ebee2658ef3a7ac6269ee34163b0475e332cc7b41075d453b13871a343248"
+    },
+    {
+      "path": "images/vendor.img",
+      "category": "origine",
+      "size": 838860800,
+      "lastWriteUtc": "2026-12-14T19:18:39.4421720Z",
+      "sha256": "87482f11017d32b84833489aa887f96941b96008abfd9c1829004ddd126eb7d2"
+    },
+    {
+      "path": "sdat2img/sdat2img.py",
+      "category": "outil",
+      "size": 5291,
+      "lastWriteUtc": "2026-12-14T19:13:03.8126852Z",
+      "sha256": "6964dbdb6a8f65bdb1daade52b8a91ba520c602bdc8d5996531f95e4d1895ee7"
+    },
+    {
+      "path": "system-config.zip",
+      "category": "derive",
+      "size": 7611,
+      "lastWriteUtc": "2026-12-14T19:22:24.7252250Z",
+      "sha256": "bbc5cce84851c3faa0b420e81cc59e2c10bd5e4bb17c3eb7279c6ed86a20ca51"
+    },
+    {
+      "path": "system-inventory.txt",
+      "category": "derive",
+      "size": 443547,
+      "lastWriteUtc": "2026-12-14T19:51:04.3870567Z",
+      "sha256": "dbd5fd794643f2d28408075729ed247d9a39a90d96fcb5f75d275edecef468c9"
+    },
+    {
+      "path": "vendor-config.zip",
+      "category": "derive",
+      "size": 54515,
+      "lastWriteUtc": "2026-12-14T19:21:08.1813520Z",
+      "sha256": "a348ed110743925fca505d0bb257fa4bfbf495f645b10b15af4266fff7e8da52"
+    },
+    {
+      "path": "vendor-inventory.txt",
+      "category": "derive",
+      "size": 302882,
+      "lastWriteUtc": "2026-12-14T19:18:46.7554681Z",
+      "sha256": "f31b4c2452261a952250954596db65cf9c9506f0792c5b80a19f1e4666deec6d"
+    }
+  ]
+}

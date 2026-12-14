@@ -1,0 +1,3 @@
+# NovaColorOS — conserver les octets exacts (aucune conversion LF/CRLF).
+# Indispensable pour que les SHA-256 du manifeste et des scripts restent vérifiables après checkout.
+* -text

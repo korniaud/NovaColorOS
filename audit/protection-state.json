@@ -1,0 +1,33 @@
+{
+  "schema": "novacoloros-opt001-protect/1",
+  "note": "Valeur = attribut lecture seule AVANT la premiere protection.",
+  "firstRecordedUtc": "2026-12-14T19:52:53.7411084Z",
+  "files": {
+    "firmware/firmware-info.json": false,
+    "firmware/update.upx": false,
+    "firmware/update.zip": false,
+    "images/system.img": false,
+    "images/vendor.img": false,
+    "extracted/abl.elf": false,
+    "extracted/boot.img": false,
+    "extracted/compatibility.zip": false,
+    "extracted/persist.img": false,
+    "extracted/pmic.elf": false,
+    "extracted/rpm.mbn": false,
+    "extracted/system.new.dat": false,
+    "extracted/system.new.dat.br": false,
+    "extracted/system.patch.dat": false,
+    "extracted/system.transfer.list": false,
+    "extracted/vendor.new.dat": false,
+    "extracted/vendor.new.dat.br": false,
+    "extracted/vendor.patch.dat": false,
+    "extracted/vendor.transfer.list": false,
+    "extracted/xbl.elf": false,
+    "extracted/META-INF/com/android/metadata": false,
+    "extracted/META-INF/com/android/otacert": false,
+    "extracted/META-INF/com/google/android/update-binary": false,
+    "extracted/META-INF/com/google/android/updater-script": false,
+    "audit/manifest-sha256.txt": true,
+    "audit/reference-firmware.json": true
+  }
+}
